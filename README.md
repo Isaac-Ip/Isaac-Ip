@@ -6,7 +6,7 @@
 <p>               
   <a href="https://sites.google.com/ocsb.ca/teh-tej2or">TEJ2O</a                                                             
 </p>
-
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
 <h2>Programming Languages</h2>
 <p>
   <a href="https://github.com/search?q=user%3AMr-Coxall+language%3Acss"><img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6.svg?logo=css3&logoColor=white"></a>
